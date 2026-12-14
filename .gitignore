@@ -1,0 +1,14 @@
+# Construction
+/target
+/dist
+*.pdb
+
+# Skills et réglages d'agents : jamais versionnés (consigne du propriétaire, 2026-12-14)
+.claude/
+skills/
+**/SKILL.md
+CLAUDE.local.md
+
+# Fichiers sensibles : un kit contient la clé du parc
+parc.cle
+parc.json

@@ -1,0 +1,5 @@
+[toolchain]
+# Dernière version stable de Rust qui cible encore Windows 7 (1.78 exige Windows 10).
+channel = "1.77.2"
+targets = ["x86_64-pc-windows-msvc", "i686-pc-windows-msvc"]
+profile = "minimal"

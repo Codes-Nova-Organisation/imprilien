@@ -1,0 +1,12 @@
+# CRT liée en statique : aucun « Visual C++ Redistributable » à installer sur les postes.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
+
+[target.i686-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
+
+# Pour régénérer Cargo.lock avec un cargo récent en respectant rust-version = 1.77 :
+#   cargo +stable generate-lockfile
+# (cargo 1.77 ignore cette clé avec un simple avertissement.)
+[resolver]
+incompatible-rust-versions = "fallback"
